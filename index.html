@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SmartPark | Simulador de Parquímetro</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <section class="card">
+      <div class="badge">Projeto POO em JavaScript</div>
+      <h1>SmartPark</h1>
+      <p class="subtitle">
+        Simulador de parquímetro com cálculo de tempo de permanência e troco.
+      </p>
+
+      <div class="form-group">
+        <label for="valor">Valor inserido</label>
+        <div class="input-wrapper">
+          <span>R$</span>
+          <input
+            type="number"
+            id="valor"
+            min="0"
+            step="0.01"
+            placeholder="Digite um valor"
+          />
+        </div>
+      </div>
+
+      <div class="actions">
+        <button id="calcularBtn" class="btn btn-primary">Calcular</button>
+        <button id="limparBtn" class="btn btn-secondary">Limpar</button>
+      </div>
+
+      <section class="pricing">
+        <h2>Tabela de permanência</h2>
+        <div class="pricing-grid">
+          <div class="pricing-item">
+            <strong>R$ 1,00</strong>
+            <span>30 minutos</span>
+          </div>
+          <div class="pricing-item">
+            <strong>R$ 1,75</strong>
+            <span>60 minutos</span>
+          </div>
+          <div class="pricing-item">
+            <strong>R$ 3,00</strong>
+            <span>120 minutos</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="resultado" class="resultado hidden"></section>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
